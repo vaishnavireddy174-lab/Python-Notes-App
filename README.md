@@ -115,7 +115,7 @@ python check_notes.py --after-restart
 
 Add your application screenshot inside a folder named `screenshots`, then display it here:
 
-![Quick Notes App](screenshots/quick-notes.png)
+![Quick Notes App](screenshorts/quick-notes.png)
 
 ## 🎯 Learning Outcomes
 
